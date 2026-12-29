@@ -1,0 +1,51 @@
+#ifndef RT_CONFIG_H__
+#define RT_CONFIG_H__
+#define RT_NAME_MAX 16
+#define RT_ALIGN_SIZE 8
+#define RT_THREAD_PRIORITY_32
+#define RT_THREAD_PRIORITY_MAX 32
+#define RT_TICK_PER_SECOND 1000
+#define RT_USING_OVERFLOW_CHECK
+#define RT_USING_HOOK
+#define RT_USING_IDLE_HOOK
+#define RT_IDLE_HOOK_LIST_SIZE 4
+#define IDLE_THREAD_STACK_SIZE 512
+#define RT_USING_SEMAPHORE
+#define RT_USING_MUTEX
+#define RT_USING_SMALL_MEM
+#define RT_USING_SMALL_MEM_AS_HEAP
+#define RT_USING_HEAP
+#define RT_USING_DEVICE
+#define RT_USING_DEVICE_IPC
+#define RT_USING_DEVICE_OPS
+#define RT_USING_CONSOLE
+#define RT_KPRINTF_USING_LONGLONG
+#define RT_CONSOLEBUF_SIZE 256
+#define RT_CONSOLE_DEVICE_NAME "uart1"
+#define RT_USING_COMPONENTS_INIT
+#define RT_USING_USER_MAIN
+#define RT_MAIN_THREAD_STACK_SIZE 2048
+#define RT_MAIN_THREAD_PRIORITY 10
+#define RT_USING_SERIAL
+#define RT_USING_SERIAL_V1
+#define RT_SERIAL_RB_BUFSZ 256
+#define RT_USING_FINSH
+#define FINSH_USING_MSH
+#define FINSH_USING_SYMTAB
+#define FINSH_USING_DESCRIPTION
+#define FINSH_USING_HISTORY
+#define FINSH_HISTORY_LINES 5
+#define FINSH_CMD_SIZE 96
+#define FINSH_THREAD_NAME "tshell"
+#define FINSH_THREAD_PRIORITY 20
+#define FINSH_THREAD_STACK_SIZE 4096
+#define FINSH_ARG_MAX 10
+/* LINK and motion diagnostics retain help and their H60 commands.
+ * Omit ps/free and generic object listings to fit the original sectors. */
+#if !defined(H60_LINK_BUILD) && !defined(H60_MOVE9_BUILD) && !defined(H60_MOVE10_BUILD) && !defined(H60_QUAD_BUILD)
+#define MSH_USING_BUILT_IN_COMMANDS
+#endif
+#define ARCH_ARM
+#define ARCH_ARM_CORTEX_M
+#define ARCH_ARM_CORTEX_M4
+#endif

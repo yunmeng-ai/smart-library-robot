@@ -1,0 +1,22 @@
+QMainWindow {
+    background: #F6F7F9;
+    color: #1F2937;
+    border: none;
+}
+
+QLabel {
+    color: #1F2937;
+    background: transparent;
+}
+
+QFrame {
+    border: none;
+}
+
+QToolTip {
+    background: #101828;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 8px;
+}
